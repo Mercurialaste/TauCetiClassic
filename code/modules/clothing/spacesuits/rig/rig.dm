@@ -83,12 +83,14 @@
 	species_restricted_locked = TRUE
 	species_restricted = list("exclude" , UNATHI , TAJARAN , DIONA , VOX)
 	sprite_sheets_refit = list(
+		HUMAN = 'icons/obj/clothing/suits.dmi',
 		UNATHI = 'icons/mob/species/unathi/suit.dmi',
 		TAJARAN = 'icons/mob/species/tajaran/suit.dmi',
 		SKRELL = 'icons/mob/species/skrell/suit.dmi',
 		VOX = 'icons/mob/species/vox/suit.dmi',
 		)
 	sprite_sheets_obj = list(
+		HUMAN = 'icons/obj/clothing/suits.dmi',
 		UNATHI = 'icons/obj/clothing/species/unathi/suits.dmi',
 		TAJARAN = 'icons/obj/clothing/species/tajaran/suits.dmi',
 		SKRELL = 'icons/obj/clothing/species/skrell/suits.dmi',
